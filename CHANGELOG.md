@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Replace the deprecated VPA `updateMode: Auto` with its alias `Recreate`.
+
 ## [1.10.15] - 2026-11-26
 
 ### Added
