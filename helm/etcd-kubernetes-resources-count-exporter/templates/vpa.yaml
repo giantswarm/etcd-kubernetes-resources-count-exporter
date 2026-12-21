@@ -23,6 +23,6 @@ spec:
     kind: Deployment
     name:  {{ tpl .Values.resource.default.name  . }}
   updatePolicy:
-    updateMode: Auto
+    updateMode: InPlaceOrRecreate
 {{ end }}
 {{ end }}
