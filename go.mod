@@ -11,9 +11,9 @@ require (
 	github.com/giantswarm/versionbundle v1.2.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/viper v1.21.0
-	go.etcd.io/etcd/api/v3 v3.7.4
-	go.etcd.io/etcd/client/pkg/v3 v3.7.4
-	go.etcd.io/etcd/client/v3 v3.7.4
+	go.etcd.io/etcd/api/v3 v3.7.5
+	go.etcd.io/etcd/client/pkg/v3 v3.7.5
+	go.etcd.io/etcd/client/v3 v3.7.5
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/kubectl v0.38.0
